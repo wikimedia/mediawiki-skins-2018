@@ -103,7 +103,7 @@ $( () => {
 				'<td>' + s( this, '.comment' ) + '</td>' +
 				'<td>' + s( this, '.mw-history-histlinks' ) + '</td>' +
 				'<td><span>' + $( this ).find( 'input' )[ 0 ].outerHTML + '</span><span>' + $( this ).find( 'input' )[ 1 ].outerHTML + '</span></td>' +
-				'<td><span uk-icon="icon: cog" role="button" aria-haspopup="menu" title="Revision tools"></span><div class="uk-padding-small uk-text-center" uk-dropdown role="menu">' + s( this, '.mw-history-undo' ) + '</div></td>' +
+				'<td><span uk-icon="icon: cog" role="button" aria-haspopup="menu" title="Revision tools"></span><div class="uk-padding-small uk-text-center" uk-dropdown role="menu">' + s( this, '.mw-change-tools-undo' ) + '</div></td>' +
 				'</tr>';
 		} );
 		$table.children().wrapAll( '<tbody />' );
